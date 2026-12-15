@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5073dc90-53f4-41b9-b8be-f86732a6a714",
+  "path": "origin-api",
+  "path_key": "origin-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/origin-api",
+    "subpath": "origin-apps\\skills\\origin-api",
+    "branch": null
+  }
+}

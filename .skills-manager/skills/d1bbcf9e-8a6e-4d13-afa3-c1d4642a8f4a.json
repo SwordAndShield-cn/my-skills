@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1bbcf9e-8a6e-4d13-afa3-c1d4642a8f4a",
+  "path": "maintain-verification-skill",
+  "path_key": "maintain-verification-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/maintain-verification-skill",
+    "subpath": "harness\\pstack\\claude-code\\skills\\maintain-verification-skill",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86b7ac0f-241d-4fa6-bcb6-30f7b80b4584",
+  "path": "no-comments",
+  "path_key": "no-comments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/no-comments",
+    "subpath": "harness\\pstack\\claude-code\\skills\\no-comments",
+    "branch": null
+  }
+}

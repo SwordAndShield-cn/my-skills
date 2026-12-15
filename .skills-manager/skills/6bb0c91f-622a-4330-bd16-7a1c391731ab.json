@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bb0c91f-622a-4330-bd16-7a1c391731ab",
+  "path": "create-verification-skill",
+  "path_key": "create-verification-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/create-verification-skill",
+    "subpath": "harness\\pstack\\claude-code\\skills\\create-verification-skill",
+    "branch": null
+  }
+}

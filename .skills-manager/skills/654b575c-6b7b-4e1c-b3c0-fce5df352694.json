@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "654b575c-6b7b-4e1c-b3c0-fce5df352694",
+  "path": "principle-explain-the-number",
+  "path_key": "principle-explain-the-number",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-explain-the-number",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-explain-the-number",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5655346-ee4b-4892-852f-d8c3d8f10684",
+  "path": "principle-separate-before-serializing-shared-state",
+  "path_key": "principle-separate-before-serializing-shared-state",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-separate-before-serializing-shared-state",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-separate-before-serializing-shared-state",
+    "branch": null
+  }
+}

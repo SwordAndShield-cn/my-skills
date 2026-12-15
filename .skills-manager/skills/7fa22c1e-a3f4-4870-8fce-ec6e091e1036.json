@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fa22c1e-a3f4-4870-8fce-ec6e091e1036",
+  "path": "principle-redesign-from-first-principles",
+  "path_key": "principle-redesign-from-first-principles",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-redesign-from-first-principles",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-redesign-from-first-principles",
+    "branch": null
+  }
+}

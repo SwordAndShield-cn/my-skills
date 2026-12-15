@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ac0d9bb-1af3-42f5-ba23-e40b97994c6d",
+  "path": "figure-it-out",
+  "path_key": "figure-it-out",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/figure-it-out",
+    "subpath": "harness\\pstack\\claude-code\\skills\\figure-it-out",
+    "branch": null
+  }
+}

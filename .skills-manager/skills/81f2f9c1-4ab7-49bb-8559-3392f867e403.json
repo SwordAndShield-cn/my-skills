@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81f2f9c1-4ab7-49bb-8559-3392f867e403",
+  "path": "poteto-help",
+  "path_key": "poteto-help",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/poteto-help",
+    "subpath": "harness\\pstack\\claude-code\\skills\\poteto-help",
+    "branch": null
+  }
+}

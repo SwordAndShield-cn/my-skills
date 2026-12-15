@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01864e0a-0b05-4382-9476-48911113f6e9",
+  "path": "principle-fix-root-causes",
+  "path_key": "principle-fix-root-causes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-fix-root-causes",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-fix-root-causes",
+    "branch": null
+  }
+}

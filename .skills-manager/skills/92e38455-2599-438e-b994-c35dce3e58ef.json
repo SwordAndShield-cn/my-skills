@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "92e38455-2599-438e-b994-c35dce3e58ef",
+  "path": "principle-attack-the-premise",
+  "path_key": "principle-attack-the-premise",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-attack-the-premise",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-attack-the-premise",
+    "branch": null
+  }
+}

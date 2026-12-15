@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "50b88fee-0be0-495f-b95a-f9fce42c3d1f",
+  "path": "benchmark-checklist",
+  "path_key": "benchmark-checklist",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/benchmark-checklist",
+    "subpath": "harness\\pstack\\claude-code\\skills\\benchmark-checklist",
+    "branch": null
+  }
+}

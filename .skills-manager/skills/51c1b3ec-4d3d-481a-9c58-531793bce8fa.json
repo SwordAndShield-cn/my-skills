@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51c1b3ec-4d3d-481a-9c58-531793bce8fa",
+  "path": "bro",
+  "path_key": "bro",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/bro",
+    "subpath": "harness\\pstack\\claude-code\\skills\\bro",
+    "branch": null
+  }
+}

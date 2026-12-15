@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "add50081-dad6-4c0e-b888-82cea4abdbd4",
+  "path": "principle-type-system-discipline",
+  "path_key": "principle-type-system-discipline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-type-system-discipline",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-type-system-discipline",
+    "branch": null
+  }
+}

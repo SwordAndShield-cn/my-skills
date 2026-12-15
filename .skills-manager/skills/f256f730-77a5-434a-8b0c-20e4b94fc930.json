@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f256f730-77a5-434a-8b0c-20e4b94fc930",
+  "path": "make-bot-ui",
+  "path_key": "make-bot-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/make-bot-ui",
+    "subpath": "harness\\pstack\\claude-code\\skills\\make-bot-ui",
+    "branch": null
+  }
+}

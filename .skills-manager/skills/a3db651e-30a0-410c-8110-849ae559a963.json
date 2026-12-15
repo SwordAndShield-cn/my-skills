@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a3db651e-30a0-410c-8110-849ae559a963",
+  "path": "grilling",
+  "path_key": "grilling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/grilling",
+    "subpath": "skills\\productivity\\grilling",
+    "branch": null
+  }
+}

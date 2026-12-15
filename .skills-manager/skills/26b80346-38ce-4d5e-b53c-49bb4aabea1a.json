@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "26b80346-38ce-4d5e-b53c-49bb4aabea1a",
+  "path": "principle-migrate-callers-then-delete-legacy-apis",
+  "path_key": "principle-migrate-callers-then-delete-legacy-apis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-migrate-callers-then-delete-legacy-apis",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-migrate-callers-then-delete-legacy-apis",
+    "branch": null
+  }
+}

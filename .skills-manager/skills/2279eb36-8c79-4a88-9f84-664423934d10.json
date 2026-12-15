@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2279eb36-8c79-4a88-9f84-664423934d10",
+  "path": "no-prose",
+  "path_key": "no-prose",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/no-prose",
+    "subpath": "harness\\pstack\\claude-code\\skills\\no-prose",
+    "branch": null
+  }
+}

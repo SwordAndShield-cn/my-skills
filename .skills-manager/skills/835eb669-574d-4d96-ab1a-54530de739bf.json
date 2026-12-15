@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "835eb669-574d-4d96-ab1a-54530de739bf",
+  "path": "principle-experience-first",
+  "path_key": "principle-experience-first",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-experience-first",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-experience-first",
+    "branch": null
+  }
+}

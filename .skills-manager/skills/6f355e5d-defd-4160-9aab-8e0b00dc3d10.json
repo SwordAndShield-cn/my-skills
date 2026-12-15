@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f355e5d-defd-4160-9aab-8e0b00dc3d10",
+  "path": "screenshot",
+  "path_key": "screenshot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/openai/skills/tree/main/skills/.curated/screenshot",
+    "subpath": "skills/.curated/screenshot",
+    "branch": "main"
+  }
+}

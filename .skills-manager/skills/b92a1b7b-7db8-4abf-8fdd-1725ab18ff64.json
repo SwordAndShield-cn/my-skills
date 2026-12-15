@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b92a1b7b-7db8-4abf-8fdd-1725ab18ff64",
+  "path": "figma",
+  "path_key": "figma",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "openai/skills/figma",
+    "subpath": "skills\\.curated\\figma",
+    "branch": null
+  }
+}

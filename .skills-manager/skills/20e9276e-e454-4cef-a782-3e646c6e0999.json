@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20e9276e-e454-4cef-a782-3e646c6e0999",
+  "path": "principle-minimize-reader-load",
+  "path_key": "principle-minimize-reader-load",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-minimize-reader-load",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-minimize-reader-load",
+    "branch": null
+  }
+}

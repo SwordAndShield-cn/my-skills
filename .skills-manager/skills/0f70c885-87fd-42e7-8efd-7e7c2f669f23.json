@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0f70c885-87fd-42e7-8efd-7e7c2f669f23",
+  "path": "principle-encode-lessons-in-structure",
+  "path_key": "principle-encode-lessons-in-structure",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-encode-lessons-in-structure",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-encode-lessons-in-structure",
+    "branch": null
+  }
+}

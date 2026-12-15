@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3aaed7b9-3cf7-48e8-847e-d4f76bcf1bc8",
+  "path": "maintain-formal-verification-skill",
+  "path_key": "maintain-formal-verification-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/maintain-formal-verification-skill",
+    "subpath": "harness\\pstack\\claude-code\\skills\\maintain-formal-verification-skill",
+    "branch": null
+  }
+}

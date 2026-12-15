@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef380007-28eb-4516-852d-168058e94540",
+  "path": "pr",
+  "path_key": "pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/pr",
+    "subpath": "skills\\engineering\\pr",
+    "branch": null
+  }
+}

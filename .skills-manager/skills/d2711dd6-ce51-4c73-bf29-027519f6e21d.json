@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2711dd6-ce51-4c73-bf29-027519f6e21d",
+  "path": "architect",
+  "path_key": "architect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/architect",
+    "subpath": "harness\\pstack\\claude-code\\skills\\architect",
+    "branch": null
+  }
+}

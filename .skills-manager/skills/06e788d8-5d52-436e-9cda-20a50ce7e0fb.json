@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06e788d8-5d52-436e-9cda-20a50ce7e0fb",
+  "path": "principle-prove-it-works",
+  "path_key": "principle-prove-it-works",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-prove-it-works",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-prove-it-works",
+    "branch": null
+  }
+}

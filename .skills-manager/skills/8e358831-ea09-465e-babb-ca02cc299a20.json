@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e358831-ea09-465e-babb-ca02cc299a20",
+  "path": "create-formal-verification-skill",
+  "path_key": "create-formal-verification-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/create-formal-verification-skill",
+    "subpath": "harness\\pstack\\claude-code\\skills\\create-formal-verification-skill",
+    "branch": null
+  }
+}

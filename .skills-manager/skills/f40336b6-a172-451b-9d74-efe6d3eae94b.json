@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f40336b6-a172-451b-9d74-efe6d3eae94b",
+  "path": "principle-foundational-thinking",
+  "path_key": "principle-foundational-thinking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-foundational-thinking",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-foundational-thinking",
+    "branch": null
+  }
+}

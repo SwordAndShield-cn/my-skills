@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e93e5053-3eaa-4627-a565-8a036582ed61",
+  "path": "ask-matt",
+  "path_key": "ask-matt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/ask-matt",
+    "subpath": "skills\\engineering\\ask-matt",
+    "branch": null
+  }
+}

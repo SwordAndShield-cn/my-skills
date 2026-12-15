@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "386e4a9f-36bb-455a-8fd7-3839ad837d92",
+  "path": "ketchup",
+  "path_key": "ketchup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/ketchup",
+    "subpath": "harness\\pstack\\claude-code\\skills\\ketchup",
+    "branch": null
+  }
+}

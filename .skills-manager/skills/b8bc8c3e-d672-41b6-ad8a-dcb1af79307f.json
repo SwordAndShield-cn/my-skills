@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8bc8c3e-d672-41b6-ad8a-dcb1af79307f",
+  "path": "perfect-docs",
+  "path_key": "perfect-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/perfect-docs",
+    "subpath": "skills\\in-progress\\perfect-docs",
+    "branch": null
+  }
+}

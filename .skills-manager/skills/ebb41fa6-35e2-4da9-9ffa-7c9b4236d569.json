@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ebb41fa6-35e2-4da9-9ffa-7c9b4236d569",
+  "path": "migrate-to-shoehorn",
+  "path_key": "migrate-to-shoehorn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/migrate-to-shoehorn",
+    "subpath": "skills\\misc\\migrate-to-shoehorn",
+    "branch": null
+  }
+}

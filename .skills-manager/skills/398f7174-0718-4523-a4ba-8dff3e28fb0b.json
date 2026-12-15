@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "398f7174-0718-4523-a4ba-8dff3e28fb0b",
+  "path": "ketchup-video",
+  "path_key": "ketchup-video",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/ketchup-video",
+    "subpath": "harness\\pstack\\claude-code\\skills\\ketchup-video",
+    "branch": null
+  }
+}

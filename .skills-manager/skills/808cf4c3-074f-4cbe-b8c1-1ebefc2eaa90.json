@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "808cf4c3-074f-4cbe-b8c1-1ebefc2eaa90",
+  "path": "figma-implement-design",
+  "path_key": "figma-implement-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "openai/skills/figma-implement-design",
+    "subpath": "skills\\.curated\\figma-implement-design",
+    "branch": null
+  }
+}

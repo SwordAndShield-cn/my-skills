@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f4d6a76-b893-499b-ba57-a3b9555d4353",
+  "path": "interrogate",
+  "path_key": "interrogate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/interrogate",
+    "subpath": "harness\\pstack\\claude-code\\skills\\interrogate",
+    "branch": null
+  }
+}

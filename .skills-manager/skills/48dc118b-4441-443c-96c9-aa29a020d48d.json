@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48dc118b-4441-443c-96c9-aa29a020d48d",
+  "path": "principle-make-operations-idempotent",
+  "path_key": "principle-make-operations-idempotent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-make-operations-idempotent",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-make-operations-idempotent",
+    "branch": null
+  }
+}
