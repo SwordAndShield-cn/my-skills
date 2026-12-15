@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "240c66e0-1cc4-4720-89a9-0da6402d6ce4",
+  "path": "swarm",
+  "path_key": "swarm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/swarm",
+    "subpath": "harness\\pstack\\claude-code\\skills\\swarm",
+    "branch": null
+  }
+}

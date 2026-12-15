@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1d78f33-fd31-4956-948e-7b57fe224371",
+  "path": "setup-pstack",
+  "path_key": "setup-pstack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/setup-pstack",
+    "subpath": "harness\\pstack\\claude-code\\skills\\setup-pstack",
+    "branch": null
+  }
+}

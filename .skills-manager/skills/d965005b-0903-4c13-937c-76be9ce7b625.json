@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d965005b-0903-4c13-937c-76be9ce7b625",
+  "path": "principle-subtract-before-you-add",
+  "path_key": "principle-subtract-before-you-add",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-subtract-before-you-add",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-subtract-before-you-add",
+    "branch": null
+  }
+}

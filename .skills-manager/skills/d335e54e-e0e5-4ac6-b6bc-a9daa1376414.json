@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d335e54e-e0e5-4ac6-b6bc-a9daa1376414",
+  "path": "reframe",
+  "path_key": "reframe",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/reframe",
+    "subpath": "harness\\pstack\\claude-code\\skills\\reframe",
+    "branch": null
+  }
+}

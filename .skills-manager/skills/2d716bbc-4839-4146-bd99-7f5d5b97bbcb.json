@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d716bbc-4839-4146-bd99-7f5d5b97bbcb",
+  "path": "statechart",
+  "path_key": "statechart",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/statechart",
+    "subpath": "harness\\pstack\\claude-code\\skills\\statechart",
+    "branch": null
+  }
+}

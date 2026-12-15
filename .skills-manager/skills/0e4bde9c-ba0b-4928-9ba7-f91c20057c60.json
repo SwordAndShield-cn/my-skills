@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e4bde9c-ba0b-4928-9ba7-f91c20057c60",
+  "path": "writing-for-agents",
+  "path_key": "writing-for-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/writing-for-agents",
+    "subpath": "skills\\productivity\\writing-for-agents",
+    "branch": null
+  }
+}

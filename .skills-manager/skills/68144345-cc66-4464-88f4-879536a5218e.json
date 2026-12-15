@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68144345-cc66-4464-88f4-879536a5218e",
+  "path": "setup-pre-commit",
+  "path_key": "setup-pre-commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/mattpocock/skills/tree/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf/skills/misc/setup-pre-commit",
+    "subpath": "skills/misc/setup-pre-commit",
+    "branch": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf"
+  }
+}

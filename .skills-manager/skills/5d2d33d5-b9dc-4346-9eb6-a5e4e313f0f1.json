@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d2d33d5-b9dc-4346-9eb6-a5e4e313f0f1",
+  "path": "writing-shape",
+  "path_key": "writing-shape",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/writing-shape",
+    "subpath": "skills\\in-progress\\writing-shape",
+    "branch": null
+  }
+}

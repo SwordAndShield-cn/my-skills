@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a11af68f-4834-4e7a-b664-6650f0136c29",
+  "path": "principle-outcome-oriented-execution",
+  "path_key": "principle-outcome-oriented-execution",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-outcome-oriented-execution",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-outcome-oriented-execution",
+    "branch": null
+  }
+}

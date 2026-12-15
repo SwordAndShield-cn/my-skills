@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "921ed4fc-8dd8-4fad-97ee-feec6b9d4cf4",
+  "path": "research",
+  "path_key": "research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/research",
+    "subpath": "skills\\engineering\\research",
+    "branch": null
+  }
+}

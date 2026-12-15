@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9075826-6c8b-4cf4-b770-7aa1dc07eb12",
+  "path": "to-spec",
+  "path_key": "to-spec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/to-spec",
+    "subpath": "skills\\engineering\\to-spec",
+    "branch": null
+  }
+}

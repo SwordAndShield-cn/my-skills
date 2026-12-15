@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71d3bcfb-2d84-4666-afdb-7f4a263a61a5",
+  "path": "typescript-best-practices",
+  "path_key": "typescript-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/typescript-best-practices",
+    "subpath": "harness\\pstack\\claude-code\\skills\\typescript-best-practices",
+    "branch": null
+  }
+}

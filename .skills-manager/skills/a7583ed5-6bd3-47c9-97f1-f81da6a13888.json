@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a7583ed5-6bd3-47c9-97f1-f81da6a13888",
+  "path": "technical-writing",
+  "path_key": "technical-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/technical-writing",
+    "subpath": "harness\\pstack\\claude-code\\skills\\technical-writing",
+    "branch": null
+  }
+}

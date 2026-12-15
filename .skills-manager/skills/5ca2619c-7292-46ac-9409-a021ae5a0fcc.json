@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ca2619c-7292-46ac-9409-a021ae5a0fcc",
+  "path": "kylin-remote-debug",
+  "path_key": "kylin-remote-debug",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

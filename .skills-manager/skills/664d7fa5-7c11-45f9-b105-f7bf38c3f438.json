@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "664d7fa5-7c11-45f9-b105-f7bf38c3f438",
+  "path": "principle-laziness-protocol",
+  "path_key": "principle-laziness-protocol",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-laziness-protocol",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-laziness-protocol",
+    "branch": null
+  }
+}

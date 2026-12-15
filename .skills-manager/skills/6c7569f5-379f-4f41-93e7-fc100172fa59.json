@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c7569f5-379f-4f41-93e7-fc100172fa59",
+  "path": "reflect",
+  "path_key": "reflect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/reflect",
+    "subpath": "harness\\pstack\\claude-code\\skills\\reflect",
+    "branch": null
+  }
+}

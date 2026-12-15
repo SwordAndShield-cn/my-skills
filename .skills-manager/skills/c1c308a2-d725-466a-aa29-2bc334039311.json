@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1c308a2-d725-466a-aa29-2bc334039311",
+  "path": "setup-ts-deep-modules",
+  "path_key": "setup-ts-deep-modules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/setup-ts-deep-modules",
+    "subpath": "skills\\in-progress\\setup-ts-deep-modules",
+    "branch": null
+  }
+}

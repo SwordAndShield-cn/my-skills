@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "460c50d8-069f-4fb4-bd88-ea756b19c3d8",
+  "path": "why",
+  "path_key": "why",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/why",
+    "subpath": "harness\\pstack\\claude-code\\skills\\why",
+    "branch": null
+  }
+}
