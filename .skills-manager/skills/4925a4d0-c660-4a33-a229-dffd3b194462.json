@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4925a4d0-c660-4a33-a229-dffd3b194462",
+  "path": "principle-never-block-on-the-human-2",
+  "path_key": "principle-never-block-on-the-human-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-never-block-on-the-human",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-never-block-on-the-human",
+    "branch": null
+  }
+}

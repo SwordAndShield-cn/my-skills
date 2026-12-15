@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abfb0060-feb0-4fbc-bab8-5e114191c582",
+  "path": "principle-sequence-verifiable-units",
+  "path_key": "principle-sequence-verifiable-units",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-sequence-verifiable-units",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-sequence-verifiable-units",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a60c36c6-b38e-41a3-994f-d29fafeea97d",
+  "path": "swarm",
+  "path_key": "swarm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

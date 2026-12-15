@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d8e1769-da50-4e33-82b3-71fd6aaa01fd",
+  "path": "ui-design-system",
+  "path_key": "ui-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

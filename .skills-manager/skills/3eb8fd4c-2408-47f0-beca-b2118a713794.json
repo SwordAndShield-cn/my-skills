@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3eb8fd4c-2408-47f0-beca-b2118a713794",
+  "path": "design-master",
+  "path_key": "design-master",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

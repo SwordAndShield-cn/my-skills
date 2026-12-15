@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f516a14c-8f4f-495f-9113-083c90e6f8cd",
+  "path": "ux设计师",
+  "path_key": "ux设计师",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

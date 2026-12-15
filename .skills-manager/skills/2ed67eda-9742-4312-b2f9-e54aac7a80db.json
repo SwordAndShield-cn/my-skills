@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2ed67eda-9742-4312-b2f9-e54aac7a80db",
+  "path": "principle-outcome-oriented-execution",
+  "path_key": "principle-outcome-oriented-execution",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

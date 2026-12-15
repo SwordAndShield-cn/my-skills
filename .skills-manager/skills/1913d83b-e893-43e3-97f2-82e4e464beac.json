@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1913d83b-e893-43e3-97f2-82e4e464beac",
+  "path": "setup-pstack",
+  "path_key": "setup-pstack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

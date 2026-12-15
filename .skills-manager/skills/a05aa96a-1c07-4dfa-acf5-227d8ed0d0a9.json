@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a05aa96a-1c07-4dfa-acf5-227d8ed0d0a9",
+  "path": "principle-encode-lessons-in-structure-2",
+  "path_key": "principle-encode-lessons-in-structure-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab3551a2-8193-46b5-808b-a165a05bafb9",
+  "path": "impeccable-2",
+  "path_key": "impeccable-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60b482ef-eca3-4e35-87c7-59588124093f",
+  "path": "unslop",
+  "path_key": "unslop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/unslop",
+    "subpath": "harness\\pstack\\claude-code\\skills\\unslop",
+    "branch": null
+  }
+}
