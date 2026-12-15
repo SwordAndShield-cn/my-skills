@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c49c475e-216f-4429-86fd-05e375ebca27",
+  "path": "principle-model-the-domain",
+  "path_key": "principle-model-the-domain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-model-the-domain",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-model-the-domain",
+    "branch": null
+  }
+}

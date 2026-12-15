@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a34d31a3-d121-4324-8622-691d148bc48d",
+  "path": "sharpen",
+  "path_key": "sharpen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/sharpen",
+    "subpath": "harness\\pstack\\claude-code\\skills\\sharpen",
+    "branch": null
+  }
+}

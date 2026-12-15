@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6ddbfa1-d4f2-4220-991b-0e4d1b463fbd",
+  "path": "principle-guard-the-context-window",
+  "path_key": "principle-guard-the-context-window",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/principle-guard-the-context-window",
+    "subpath": "harness\\pstack\\claude-code\\skills\\principle-guard-the-context-window",
+    "branch": null
+  }
+}

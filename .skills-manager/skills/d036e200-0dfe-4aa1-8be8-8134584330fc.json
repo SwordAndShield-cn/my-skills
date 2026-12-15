@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d036e200-0dfe-4aa1-8be8-8134584330fc",
+  "path": "recall",
+  "path_key": "recall",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/recall",
+    "subpath": "harness\\pstack\\claude-code\\skills\\recall",
+    "branch": null
+  }
+}

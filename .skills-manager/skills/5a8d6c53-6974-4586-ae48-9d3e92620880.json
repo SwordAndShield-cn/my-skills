@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a8d6c53-6974-4586-ae48-9d3e92620880",
+  "path": "software-factory",
+  "path_key": "software-factory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/software-factory",
+    "subpath": "skills\\in-progress\\software-factory",
+    "branch": null
+  }
+}

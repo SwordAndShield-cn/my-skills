@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "723116f6-067b-4561-a264-cb667480b5b5",
+  "path": "to-questionnaire",
+  "path_key": "to-questionnaire",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/to-questionnaire",
+    "subpath": "skills\\productivity\\to-questionnaire",
+    "branch": null
+  }
+}

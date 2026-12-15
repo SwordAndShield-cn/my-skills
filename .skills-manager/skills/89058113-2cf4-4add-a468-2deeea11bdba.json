@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89058113-2cf4-4add-a468-2deeea11bdba",
+  "path": "show-me-your-work",
+  "path_key": "show-me-your-work",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "cursor/plugins/show-me-your-work",
+    "subpath": "harness\\pstack\\claude-code\\skills\\show-me-your-work",
+    "branch": null
+  }
+}
