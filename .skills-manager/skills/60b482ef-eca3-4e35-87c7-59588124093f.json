@@ -4,7 +4,10 @@
   "path": "unslop",
   "path_key": "unslop",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "写作"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/unslop",

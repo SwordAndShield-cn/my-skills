@@ -4,7 +4,10 @@
   "path": "principle-migrate-callers-then-delete-legacy-apis",
   "path_key": "principle-migrate-callers-then-delete-legacy-apis",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-migrate-callers-then-delete-legacy-apis",

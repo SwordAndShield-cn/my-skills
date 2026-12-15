@@ -4,7 +4,10 @@
   "path": "claude-handoff",
   "path_key": "claude-handoff",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "思维方法"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/claude-handoff",

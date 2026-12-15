@@ -4,7 +4,10 @@
   "path": "create-formal-verification-skill",
   "path_key": "create-formal-verification-skill",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "思维方法"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/create-formal-verification-skill",

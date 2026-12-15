@@ -4,7 +4,10 @@
   "path": "impeccable",
   "path_key": "impeccable",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Impeccable",
+    "设计"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "pbakaus/impeccable/impeccable",

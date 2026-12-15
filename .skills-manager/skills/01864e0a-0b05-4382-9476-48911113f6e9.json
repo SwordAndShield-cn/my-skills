@@ -4,7 +4,10 @@
   "path": "principle-fix-root-causes",
   "path_key": "principle-fix-root-causes",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-fix-root-causes",

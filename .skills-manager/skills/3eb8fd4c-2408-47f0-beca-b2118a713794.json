@@ -4,7 +4,10 @@
   "path": "design-master",
   "path_key": "design-master",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "CodeBuddy",
+    "设计"
+  ],
   "source": {
     "type": "import",
     "ref": null,

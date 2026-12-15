@@ -4,7 +4,10 @@
   "path": "principle-attack-the-premise",
   "path_key": "principle-attack-the-premise",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-attack-the-premise",

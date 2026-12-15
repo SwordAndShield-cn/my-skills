@@ -5,8 +5,8 @@
   "path_key": "aspnet-core",
   "enabled": true,
   "tags": [
-    "engineering",
-    "openai"
+    "OpenAI",
+    "工程开发"
   ],
   "source": {
     "type": "skillssh",

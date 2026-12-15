@@ -4,7 +4,10 @@
   "path": "statechart",
   "path_key": "statechart",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/statechart",

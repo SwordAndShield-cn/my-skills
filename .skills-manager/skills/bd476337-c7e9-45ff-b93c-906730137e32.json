@@ -4,7 +4,10 @@
   "path": "principle-boundary-discipline",
   "path_key": "principle-boundary-discipline",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-boundary-discipline",

@@ -4,7 +4,10 @@
   "path": "why",
   "path_key": "why",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/why",

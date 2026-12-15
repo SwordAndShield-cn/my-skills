@@ -4,7 +4,10 @@
   "path": "show-me-your-work",
   "path_key": "show-me-your-work",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "思维方法"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/show-me-your-work",

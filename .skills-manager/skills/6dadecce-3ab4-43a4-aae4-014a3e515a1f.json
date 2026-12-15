@@ -4,7 +4,10 @@
   "path": "teach",
   "path_key": "teach",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "写作"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/teach",

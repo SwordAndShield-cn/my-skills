@@ -4,7 +4,10 @@
   "path": "principle-exhaust-the-design-space",
   "path_key": "principle-exhaust-the-design-space",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-exhaust-the-design-space",

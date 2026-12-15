@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "fb3cf674-b5f5-44ba-a657-ab93a649ac98",
+  "name": "全量技能",
+  "description": "由 agent 目录迁入 Library 的技能（商城/GitHub 源，可检查更新），共 110 个",
+  "icon": null,
+  "sort_order": 999
+}

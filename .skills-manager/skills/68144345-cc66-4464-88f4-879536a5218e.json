@@ -4,7 +4,9 @@
   "path": "setup-pre-commit",
   "path_key": "setup-pre-commit",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "工程开发"
+  ],
   "source": {
     "type": "git",
     "ref": "https://github.com/mattpocock/skills/tree/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf/skills/misc/setup-pre-commit",

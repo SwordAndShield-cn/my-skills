@@ -4,7 +4,10 @@
   "path": "principle-sequence-verifiable-units",
   "path_key": "principle-sequence-verifiable-units",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-sequence-verifiable-units",

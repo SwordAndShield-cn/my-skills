@@ -4,7 +4,10 @@
   "path": "principle-outcome-oriented-execution",
   "path_key": "principle-outcome-oriented-execution",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-outcome-oriented-execution",

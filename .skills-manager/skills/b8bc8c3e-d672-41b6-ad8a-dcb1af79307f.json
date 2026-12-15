@@ -4,7 +4,10 @@
   "path": "perfect-docs",
   "path_key": "perfect-docs",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "文档"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/perfect-docs",

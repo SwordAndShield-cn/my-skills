@@ -4,7 +4,10 @@
   "path": "migrate-to-shoehorn",
   "path_key": "migrate-to-shoehorn",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/migrate-to-shoehorn",

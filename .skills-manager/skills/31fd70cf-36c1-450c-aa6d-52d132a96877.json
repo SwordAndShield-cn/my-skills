@@ -5,8 +5,8 @@
   "path_key": "blast-radius",
   "enabled": true,
   "tags": [
-    "cursor-plugins",
-    "thinking"
+    "Cursor插件",
+    "思维方法"
   ],
   "source": {
     "type": "skillssh",

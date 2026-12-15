@@ -4,7 +4,10 @@
   "path": "implement-spec",
   "path_key": "implement-spec",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/implement-spec",

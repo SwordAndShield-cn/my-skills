@@ -4,7 +4,10 @@
   "path": "principle-build-the-lever",
   "path_key": "principle-build-the-lever",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-build-the-lever",

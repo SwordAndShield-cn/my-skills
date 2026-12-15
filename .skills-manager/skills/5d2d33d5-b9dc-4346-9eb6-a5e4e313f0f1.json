@@ -4,7 +4,10 @@
   "path": "writing-shape",
   "path_key": "writing-shape",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "写作"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/writing-shape",

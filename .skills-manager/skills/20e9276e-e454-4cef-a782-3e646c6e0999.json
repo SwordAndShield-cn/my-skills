@@ -4,7 +4,10 @@
   "path": "principle-minimize-reader-load",
   "path_key": "principle-minimize-reader-load",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-minimize-reader-load",

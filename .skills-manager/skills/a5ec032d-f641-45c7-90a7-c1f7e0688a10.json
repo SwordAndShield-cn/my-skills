@@ -4,7 +4,10 @@
   "path": "writing-fragments",
   "path_key": "writing-fragments",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "写作"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/writing-fragments",

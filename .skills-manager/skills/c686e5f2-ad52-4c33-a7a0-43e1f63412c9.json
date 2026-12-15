@@ -4,7 +4,10 @@
   "path": "tdd",
   "path_key": "tdd",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/tdd",

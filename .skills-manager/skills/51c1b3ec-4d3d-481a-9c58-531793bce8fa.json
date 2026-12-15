@@ -5,8 +5,8 @@
   "path_key": "bro",
   "enabled": true,
   "tags": [
-    "cursor-plugins",
-    "engineering"
+    "Cursor插件",
+    "工程开发"
   ],
   "source": {
     "type": "skillssh",

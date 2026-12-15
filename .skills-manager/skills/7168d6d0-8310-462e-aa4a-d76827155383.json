@@ -4,7 +4,10 @@
   "path": "wayfinder",
   "path_key": "wayfinder",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/wayfinder",

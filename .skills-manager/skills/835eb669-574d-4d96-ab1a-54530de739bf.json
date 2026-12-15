@@ -4,7 +4,10 @@
   "path": "principle-experience-first",
   "path_key": "principle-experience-first",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-experience-first",

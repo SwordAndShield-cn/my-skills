@@ -4,7 +4,10 @@
   "path": "to-questionnaire",
   "path_key": "to-questionnaire",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "写作"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/to-questionnaire",

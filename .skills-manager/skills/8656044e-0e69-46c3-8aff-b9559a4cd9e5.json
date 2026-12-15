@@ -4,7 +4,10 @@
   "path": "pdf",
   "path_key": "pdf",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Anthropic",
+    "文档"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "anthropics/skills/pdf",

@@ -4,7 +4,10 @@
   "path": "scaffold-exercises",
   "path_key": "scaffold-exercises",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/scaffold-exercises",

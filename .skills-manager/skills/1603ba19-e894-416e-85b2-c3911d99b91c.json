@@ -4,7 +4,10 @@
   "path": "grill-with-docs",
   "path_key": "grill-with-docs",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "思维方法"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/grill-with-docs",

@@ -4,7 +4,10 @@
   "path": "maintain-formal-verification-skill",
   "path_key": "maintain-formal-verification-skill",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "思维方法"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/maintain-formal-verification-skill",

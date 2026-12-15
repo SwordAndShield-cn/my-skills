@@ -4,7 +4,10 @@
   "path": "reflect",
   "path_key": "reflect",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "思维方法"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/reflect",

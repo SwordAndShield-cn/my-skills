@@ -4,7 +4,10 @@
   "path": "pr",
   "path_key": "pr",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/pr",

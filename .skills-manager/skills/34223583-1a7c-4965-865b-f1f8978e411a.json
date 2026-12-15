@@ -4,7 +4,10 @@
   "path": "setup-matt-pocock-skills",
   "path_key": "setup-matt-pocock-skills",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/setup-matt-pocock-skills",

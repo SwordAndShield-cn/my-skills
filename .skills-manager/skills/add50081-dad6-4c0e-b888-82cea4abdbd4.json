@@ -4,7 +4,10 @@
   "path": "principle-type-system-discipline",
   "path_key": "principle-type-system-discipline",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-type-system-discipline",

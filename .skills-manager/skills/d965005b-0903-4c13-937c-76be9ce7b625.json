@@ -4,7 +4,10 @@
   "path": "principle-subtract-before-you-add",
   "path_key": "principle-subtract-before-you-add",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-subtract-before-you-add",

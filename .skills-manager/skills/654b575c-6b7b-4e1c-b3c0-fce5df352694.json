@@ -4,7 +4,10 @@
   "path": "principle-explain-the-number",
   "path_key": "principle-explain-the-number",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/principle-explain-the-number",

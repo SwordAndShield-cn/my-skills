@@ -4,7 +4,10 @@
   "path": "diagnosing-bugs",
   "path_key": "diagnosing-bugs",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "工程开发"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/diagnosing-bugs",

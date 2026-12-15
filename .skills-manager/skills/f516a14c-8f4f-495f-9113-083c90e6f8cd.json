@@ -4,7 +4,10 @@
   "path": "ux设计师",
   "path_key": "ux设计师",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "CodeBuddy",
+    "设计"
+  ],
   "source": {
     "type": "import",
     "ref": null,

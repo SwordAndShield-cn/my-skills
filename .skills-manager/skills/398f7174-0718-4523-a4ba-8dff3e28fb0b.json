@@ -4,7 +4,10 @@
   "path": "ketchup-video",
   "path_key": "ketchup-video",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Cursor插件",
+    "思维方法"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/ketchup-video",

@@ -4,7 +4,10 @@
   "path": "writing-for-agents",
   "path_key": "writing-for-agents",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "写作"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/writing-for-agents",

@@ -4,7 +4,10 @@
   "path": "grilling",
   "path_key": "grilling",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "MattPocock",
+    "思维方法"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/grilling",
