@@ -4,7 +4,10 @@
   "path": "blast-radius",
   "path_key": "blast-radius",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "cursor-plugins",
+    "thinking"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/blast-radius",

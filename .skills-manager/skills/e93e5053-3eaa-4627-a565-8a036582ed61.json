@@ -4,7 +4,10 @@
   "path": "ask-matt",
   "path_key": "ask-matt",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "mattpocock",
+    "thinking"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/ask-matt",

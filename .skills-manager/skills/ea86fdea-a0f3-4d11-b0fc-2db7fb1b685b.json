@@ -4,7 +4,10 @@
   "path": "aspnet-core",
   "path_key": "aspnet-core",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "engineering",
+    "openai"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "openai/skills/aspnet-core",

@@ -4,7 +4,10 @@
   "path": "architect",
   "path_key": "architect",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "cursor-plugins",
+    "engineering"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/architect",

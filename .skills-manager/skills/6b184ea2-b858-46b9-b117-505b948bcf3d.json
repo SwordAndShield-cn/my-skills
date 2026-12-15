@@ -4,7 +4,10 @@
   "path": "chief-of-staff",
   "path_key": "chief-of-staff",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "mattpocock",
+    "thinking"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "mattpocock/skills/chief-of-staff",

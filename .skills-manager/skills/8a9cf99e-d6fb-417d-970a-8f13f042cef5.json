@@ -4,7 +4,10 @@
   "path": "arena",
   "path_key": "arena",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "cursor-plugins",
+    "engineering"
+  ],
   "source": {
     "type": "skillssh",
     "ref": "cursor/plugins/arena",
